@@ -1,0 +1,13 @@
+path: /kaggle/working/D Fire Dataset  # dataset root dir
+train: /content/data/train  # train images (relative to 'path')
+val: /content/data/val  # val images (relative to 'path')
+test: /content/data/test  # test images (relative to 'path')
+
+# Classes
+names: ['smoke', 'fire']  # Replace with your actual class names
+
+# Counts
+nc: 2  # number of classes
+train_count: 14122
+val_count: 3099
+test_count: 4306
